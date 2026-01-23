@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+  <!--
+  © 2026 Giorgos. All rights reserved.
+  This code is for viewing purposes only. Copying, modifying, or redistribution is not allowed.
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Βιταμίν3ς</title>
+
+  <style>
+   html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+
+
+.navbar {
+  background-color: #333;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+
+header {
+  background-color: orange;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+.products {
+  justify-content: center;
+}
+
+section {
+  padding: 50px 80px;
+  background-color: white;
+  margin-bottom: 20px;
+}
+div:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+.products {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+.products {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+section {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 50px 80px;
+  margin: 40px;
+  border-radius: 12px;
+}
+.card {
+  background: white;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+h2 {
+  color: #e67e22;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+header {
+  background-image: url("Images/header2.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+}
+header {
+  position: relative;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background-image: url("Images/backroundpic.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header h1,
+header p {
+  position: relative;
+}
+@media (max-width: 768px) {
+  .products {
+    flex-direction: column;
+    align-items: center;
+  }
+  .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="#about">Εμείς</a>
+    <a href="#products">Προϊόντα</a>
+    <a href="#production">Παραγωγή</a>
+  </nav>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Βιταμίν3ς</h1>
+    <p>μοτο</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>Λίγα λόγια για εμάς</h2>
+    <p>
+      Ασχολούμαστε με την παραγωγή φυσικών και υγιεινών χυμών.
+    </p>
+  </section>
+<section>
+  <h2>Γιατί Βιταμίν3ς;</h2>
+  <ul>
+    <li>✔ 100% φυσικά φρούτα</li>
+    <li>✔ Χωρίς συντηρητικά</li>
+    <li>✔ Καθημερινή παραγωγή</li>
+    <li>✔ Σεβασμός στο περιβάλλον</li>
+  </ul>
+</section>
+
+  <!-- PRODUCTS -->
+    <section id="products">
+  <h2>Οι χυμοί μας</h2>
+
+  <div class="products">
+    <div class="card">
+      <img src="Images/juice1.jpg.jpg" alt="Orange Juice">
+      <h3>Χυμός Πορτοκάλι</h3>
+      <p>100% Φρέσκα Πορτοκάλια</p>
+    </div>
+
+    <div class="card">
+      <img src="Images/juice2.jpg.jpg" alt="Apple Juice">
+      <h3>Χυμός Μήλου</h3>
+      <p>100% φυσικός χυμός μήλου</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- PRODUCTION -->
+  <section id="production">
+    <h2>Η Παραγωγή μας</h2>
+    <p>
+      Οι  χυμοί μας παράγονται καθημερινά με σύγχρονες μεθόδους.
+    </p>
+  </section>
+  <footer style="text-align:center; padding:20px; background:#333; color:white;">
+  © 2026 Βιταμίν3ς – Εταιρεία Χυμών
+</footer>
+
+</body>
+</html>
